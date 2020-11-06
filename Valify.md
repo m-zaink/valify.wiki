@@ -1,4 +1,3 @@
-# valify
 ---
 <div>
 <center>
